@@ -8,7 +8,8 @@ Hosted systems:
 * https://www.neum.ai/ (discussed at: https://news.ycombinator.com/item?id=37824547#37827449)
 * https://embeddingsync.com/
 
-
+Articles:
+* https://outerbounds.com/blog/retrieval-augmented-generation/
 
 Related libs:
 * https://github.com/microsoft/semantic-memory
