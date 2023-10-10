@@ -1,4 +1,4 @@
-# This is The Opinionated RAG Wiki.
+# This is The Opinionated RAG Wiki
 
 Or maybe it should be [Opinionated TAG Wiki](https://github.com/zby/answerbot/wiki/Tool-Augmented-Generation/)
 
