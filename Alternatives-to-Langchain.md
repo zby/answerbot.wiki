@@ -1,4 +1,4 @@
-My personal opinion Langchain is bad design, but so far I have not found any good alternative, beside writing directly to the LLM apis - zzbbyy
+Langchain is bad design, but so far I have not found any good alternative, beside writing directly to the LLM apis - zzbbyy
 
 Initial list compiled from https://news.ycombinator.com/item?id=37118386
 
