@@ -1,4 +1,4 @@
-This is great: [Language Agent Tree Search Unifies Reasoning Acting and Planing in Language Models](https://github.com/andyz245/LanguageAgentTreeSearch/blob/main)
+This is great: [Language Agent Tree Search Unifies Reasoning Acting and Planing in Language Models](https://arxiv.org/pdf/2310.04406v1.pdf)
 With code at: https://github.com/andyz245/LanguageAgentTreeSearch
 
 
