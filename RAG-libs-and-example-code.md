@@ -1,3 +1,14 @@
 * OpenAI cookbook examples:
   * https://cookbook.openai.com/examples/question_answering_using_a_search_api
   * https://cookbook.openai.com/examples/vector_databases/elasticsearch/elasticsearch-retrieval-augmented-generation
+* LATS https://github.com/andyz245/LanguageAgentTreeSearch
+* https://github.com/IntelLabs/fastRAG
+
+Hosted systems:
+* https://www.neum.ai/ (discussed at: https://news.ycombinator.com/item?id=37824547#37827449)
+* https://embeddingsync.com/
+
+
+
+Related libs:
+* https://github.com/microsoft/semantic-memory
