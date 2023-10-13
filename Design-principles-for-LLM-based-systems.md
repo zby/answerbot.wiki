@@ -37,4 +37,4 @@ This is quite obvious that prompts will change often in an LLM based system. So 
 An open question is how practical is making our systems independent from the particular LLM used (GPT-x, Claude, Bard, Llama, etc). Maybe it is like databases - where we don't see many systems that can swap the underlying RDBMs?
 
 ## Don't require too much structure from the LLM
-For example the LLM can number lines or actions or other items - but this might be brittle and change from version to version, but you can easily number lines on the python side.
+For example the LLM can number lines or actions or other items - but this might be brittle and change from version to version, but you can easily number lines on the python side. In the example above `Thought 1: I need to` - the numbering seems excessive.
