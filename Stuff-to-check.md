@@ -3,3 +3,5 @@
 * MemWalker: https://twitter.com/IntuitMachine/status/1712044203616747857
 
 * https://github.com/stanfordnlp/dspy
+
+* https://github.com/cpacker/MemGPT
